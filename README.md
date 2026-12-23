@@ -6,6 +6,7 @@ AIxEnergy Map is a remote Model Context Protocol (MCP) server for data center si
 - Transport: remote server, nothing to install locally
 - Documentation: https://map.aixenergy.io/docs/mcp
 - Website: https://map.aixenergy.io
+- Membership: https://www.aixenergy.io/membership/
 - Official MCP Registry name: `io.aixenergy/map`
 
 This repository is the public home for the server's registry listing and usage documentation. The server itself is hosted by AIxEnergy, and its source code is not published here.
@@ -21,7 +22,19 @@ Two options are supported:
    - Authorization server metadata: `https://map.aixenergy.io/.well-known/oauth-authorization-server`
 2. **Bearer token.** Send `Authorization: Bearer <token>` with each request. Accepted tokens include OAuth access tokens, AIxEnergy member tokens, and personal API tokens (`aix_pat_...`) created after signing in at https://map.aixenergy.io/mcp. Scoped service keys are also supported.
 
-Access depends on your AIxEnergy plan. The AIxEnergy MCP plan includes a set of read-only tools with a monthly call limit; Apps and Analyst plans include the full tool set. Plan details are on the documentation page.
+Access depends on your AIxEnergy Intelligence plan. **AIxEnergy Data & MCP ($4,900/yr)** includes quarterly GIS/CSV Data Packs and 5,000 MCP tool calls per month. **Apps ($15,000/yr per seat)** and **Analyst ($25,000/yr per seat)** include full MCP. Current plan details are on the [membership page](https://www.aixenergy.io/membership/). Request a trial, live demo, or invoice at https://www.aixenergy.io/membership/#trial-request.
+
+## Membership
+
+MCP access is included with AIxEnergy Intelligence:
+
+| Plan | Price | MCP access |
+| --- | --- | --- |
+| **AIxEnergy Data & MCP** | $4,900/yr | Quarterly GIS/CSV Data Packs and 5,000 MCP tool calls per month |
+| **Apps** | $15,000/yr per seat | Full MCP included |
+| **Analyst** | $25,000/yr per seat | Full MCP included |
+
+Data & MCP is billed annually by card. Apps and Analyst start with a 7-day trial and are billed by invoice. Request a trial, live demo, or invoice at [https://www.aixenergy.io/membership/#trial-request](https://www.aixenergy.io/membership/#trial-request).
 
 ## Configuration
 
@@ -175,3 +188,5 @@ The server currently exposes 33 tools. Which tools and arguments you can call de
 ## Support
 
 Questions or access requests: bowens@aixenergy.io
+
+Trial, demo, or invoice: https://www.aixenergy.io/membership/#trial-request
